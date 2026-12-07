@@ -1,0 +1,27 @@
+=== Representative properties ===
+Property                                         Result          Bound
+a_fifo_to_shift_reg                              proven          Infinite
+a_mac_runs_64_cycles                             proven          Infinite
+a_output_valid_timing                            proven          Infinite
+a_fir_output_schedule                            proven          Infinite
+a_fir_reference_operands                         undetermined    24 -
+a_fir_sums_start_at_zero                         proven          Infinite
+a_fir_sums_stay_equal                            proven          Infinite
+a_fir_reference_mac_window                       proven          Infinite
+a_fir_accumulators_match                         undetermined    6 -
+a_fir_output_value                               undetermined    67 -
+a_output_slice                                   proven          Infinite
+a_count_in_range                                 proven          Infinite
+c_fifo_full                                      covered         2 -
+a_fifo_handshake                                 proven          Infinite
+c_full_read_write                                covered         7 -
+
+=== Generated assertion groups ===
+a_bit_order                    16/16 proven with infinite bounds
+g_fv_history                   127/127 proven with infinite bounds
+g_fv_coefficient               128/128 proven with infinite bounds
+a_tap_sequence                 64/64 proven with infinite bounds
+a_reference_state_matches      16/16 proven with infinite bounds
+
+=== End-to-end assumption ===
+[1]   <embedded>::top_module.as_coefficients_fixed  as_coefficients_fixed  N/A temporary      
